@@ -35,7 +35,7 @@ GENERACIONES = [
             ("1921", "Campaña Nacional contra la Fiebre Amarilla — primera campaña basada en microbiología e inmunología."),
             ("1922", "Escuela de Salubridad: primera escuela de salud pública de América Latina."),
             ("1928", "Unidades Sanitarias Cooperativas con apoyo Rockefeller en Veracruz — modelo de salud local."),
-            ("1937", "Secretaría de Asistencia Pública — primera estructura independiente de atención médica estatal."),
+            ("1937", "Secretaría de Asistencia Pública (SAP) — primera estructura independiente de atención médica estatal."),
             ("1943", "SSA (fusión DSP + SAP) + IMSS + Hospital Infantil de México: año fundacional del sistema."),
         ],
         "instituciones": [
