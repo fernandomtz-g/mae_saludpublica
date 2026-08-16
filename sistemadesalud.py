@@ -21,8 +21,7 @@ GENERACIONES = [
             "La Constitución de 1917 crea las bases del sistema: el Consejo de Salubridad "
             "General (CSG) y el Departamento de Salubridad Pública (DSP). El objetivo era "
             "controlar epidemias y proteger a la población posrevolucionaria. El clímax "
-            "llega en 1943 con la creación simultánea de la Secretaría de Salubridad y
-Asistencia (SSA) y el IMSS."
+            "llega en 1943 con la creación simultánea de la Secretaría de Salubridad y Asistencia (SSA) y el IMSS."
         ),
         "contexto": (
             "La Revolución dejó al país devastado: se estima que la pandemia de influenza "
